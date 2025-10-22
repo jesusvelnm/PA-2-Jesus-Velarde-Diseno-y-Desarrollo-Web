@@ -1,0 +1,127 @@
+/* cosas generales */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+.header {
+  background-color: #2b3d52;
+  padding: 10px 0;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.header_fijo {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+/* inicio */
+.pagina_inicio {
+  background-image: url("https://www.superpet.pe/on/demandware.static/-/Sites-SuperPet-master-catalog/default/dwa5762bd1/images/MD008021-1.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: black; /* texto negro */
+  text-align: center;
+}
+
+.contenido_centro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 80vh;
+}
+
+/* blog */
+.contenido_blog {
+  margin-top: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  gap: 20px;
+}
+
+.imagen_blog {
+  width: 300px;
+  border-radius: 15px;
+}
+
+.texto_blog {
+  max-width: 500px;
+}
+
+/* galeria */
+.galeria {
+  margin-top: 80px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.galeria img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+/* videos */
+.videos {
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.video_resp iframe {
+  width: 90%;
+  max-width: 560px;
+  border-radius: 10px;
+}
+
+/* pie de pagina */
+.pie {
+  text-align: center;
+  padding: 20px;
+  background-color: #2b3d52;
+  color: white;
+  margin-top: 50px;
+}
+
+.pie a {
+  color: #ffcc66;
+  text-decoration: none;
+}
+
+.pie a:hover {
+  text-decoration: underline;
+}
